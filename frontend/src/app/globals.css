@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* ===============================
+   Gopher Font (Adobe Typekit)
+   =============================== */
+@font-face {
+  font-family: "Gopher";
+  src: url("https://use.typekit.net/af/0a837c/00000000000000007735cb08/31/d?subset_id=2&fvd=n4&v=3") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===============================
+   White Theme Variables
+   =============================== */
+:root {
+  --background: #fbf6f1;
+  /* pure white */
+  --foreground: #223614;
+  /* near-black text for readability */
+}
+
+/* ===============================
+   Global Styles
+   =============================== */
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: "Gopher", sans-serif;
+}
