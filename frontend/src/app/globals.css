@@ -1,8 +1,5 @@
 @import "tailwindcss";
 
-/* ===============================
-   Gopher Font (Adobe Typekit)
-   =============================== */
 @font-face {
   font-family: "Gopher";
   src: url("https://use.typekit.net/af/0a837c/00000000000000007735cb08/31/d?subset_id=2&fvd=n4&v=3") format("woff2");
@@ -11,19 +8,11 @@
   font-display: swap;
 }
 
-/* ===============================
-   White Theme Variables
-   =============================== */
 :root {
   --background: #fbf6f1;
-  /* pure white */
   --foreground: #223614;
-  /* near-black text for readability */
 }
 
-/* ===============================
-   Global Styles
-   =============================== */
 html,
 body {
   background-color: var(--background);
@@ -31,7 +20,6 @@ body {
   font-family: "Gopher", sans-serif;
 }
 
-/* Base animation classes - apply to ALL text and images */
 .animate-text {
   opacity: 0;
   transform: translateY(1.5rem);
@@ -44,7 +32,6 @@ body {
   transition: all 1s ease-out;
 }
 
-/* When element comes into view */
 .animate-visible {
   opacity: 1;
   transform: translateY(0);
@@ -54,7 +41,6 @@ body {
   transition: all 2s ease-out;
 }
 
-/* Custom plus icon animation - vertical line rotates to merge with horizontal */
 .plus-icon {
   position: relative;
   display: block;
@@ -70,7 +56,6 @@ body {
 }
 
 .plus-icon::before {
-  /* Horizontal line - stays in place */
   top: 50%;
   left: 0;
   right: 0;
@@ -79,7 +64,6 @@ body {
 }
 
 .plus-icon::after {
-  /* Vertical line - rotates to merge with horizontal */
   top: 0;
   bottom: 0;
   left: 50%;
@@ -89,6 +73,5 @@ body {
 }
 
 .plus-icon.open::after {
-  /* Vertical line rotates -90 degrees to merge with horizontal (opposite direction) */
   transform: translateX(-50%) rotate(-90deg);
 }

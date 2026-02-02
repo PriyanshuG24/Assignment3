@@ -91,7 +91,7 @@ const page = () => {
       <section id="my-spec" className="w-full px-4 py-16">
         <div className="mx-auto ">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-medium animate-text">My Specialties</h1>
+            <h1 className="lg:text-6xl md:text-4xl  text-3xl font-medium animate-text">My Specialties</h1>
           </div>
           <div className="grid px-10  gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((specialty) => (
@@ -121,16 +121,16 @@ const page = () => {
             </div>
   
             <div className="w-full bg-[#c2bfcb]  flex flex-col justify-center items-start ">
-              <div className="px-10 ">
-                <h1 className="text-4xl font-medium leading-tight mt-20 animate-text">
-                You don’t have to do this all alone.
+              <div className="px-6 md:px-10 lg:px-16">
+                <h1 className="text-xl md:text-3xl lg:text-5xl font-medium leading-tight mt-8 md:mt-12 lg:mt-20 animate-text">
+                You don't have to do this all <span className="italic">alone.</span>
               </h1>
   
-              <h3 className="mt-4 text-2xl font-medium animate-text">
-                If you are facing any of these, there’s hope:
+              <h3 className="mt-4 text-lg md:text-xl lg:text-2xl font-medium animate-text">
+                If you are facing any of these, there's hope:
               </h3>
   
-              <ul className="mt-4 space-y-4 pl-18 list-disc text-xl animate-text">
+              <ul className="mt-4 space-y-4 pl-6 md:pl-12 lg:pl-18 list-disc text-base md:text-lg lg:text-xl animate-text">
                 <li>Persistent feelings of sadness or hopelessness</li>
                 <li>Trouble focusing or making decisions</li>
                 <li>Difficulty maintaining relationships</li>
@@ -138,45 +138,45 @@ const page = () => {
                 <li>A pervasive sense of being overwhelmed</li>
               </ul>
   
-              <h3 className="mt-6 text-xl leading-relaxed animate-text">
-                With empathy and guidance, we&apos;ll work together to navigate the
+              <h3 className="mt-6 text-base md:text-lg lg:text-2xl leading-relaxed animate-text">
+                With empathy and guidance, we'll work together to navigate the
                 challenges life throws your way.
               </h3>
               </div>
   
-              <button className="mt-12 w-full flex items-center justify-center gap-2 border-t border-black font-semibold px-8 py-4 uppercase hover:bg-[#223614] hover:text-white animate-button animate-text">
+              <button className="mt-12 w-full flex items-center justify-center gap-2 border-t border-black font-semibold px-8 py-8 uppercase hover:bg-[#223614] hover:text-white animate-button animate-text">
                   Work with me <ArrowRightIcon className="h-5 w-5" />
               </button>
             </div>
           </div>
         </div>
       </section>
-      <section id="lets-chat" className="w-full bg-[#e5e0da] px-4 py-20">
-        <div className="mx-auto w-full max-w-6xl">
-          <div className="flex flex-col-reverse gap-12 md:grid md:grid-cols-2 md:items-center ">
+       <section id="lets-chat" className="w-full bg-[#e5e0da] px-4 py-20">
+        <div className="mx-auto w-full">
+          <div className="flex flex-col-reverse gap-12 md:grid md:grid-cols-2 md:items-center">
             
-          <div className="ml-5 w-fit mx-auto flex flex-col items-start ">
-              <p className="text-4xl font-medium leading-relaxed animate-text">
-                  Hi, I’m Lilac.
+          <div className="w-fit mx-auto flex flex-col items-center md:items-center px-4">
+              <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-relaxed animate-text text-left self-start pl-0 md:pl-4 lg:pl-8">
+                  Hi, I'm Lilac.
               </p>
-              <p className="mt-5 max-w-xl leading-relaxed text-xl animate-text">
+              <p className="mt-8 leading-relaxed text-xl md:text-xl lg:text-xl animate-text pr-4 pl-0 md:pl-4 lg:pl-8 text-center text-left self-start">
                   I'm committed to providing a safe and supportive environment where
                   we can explore your thoughts, feelings, and behaviors. With empathy
                   and guidance, we'll work together to navigate the challenges life
                   throws your way.
               </p>
   
-              <button className="mt-12 mx-auto flex items-center justify-center gap-2 border border-black px-8 py-4 uppercase hover:bg-[#223614] hover:text-white animate-text animate-button">
+              <button className="mt-12 mx-auto flex items-center justify-center gap-2 border border-black px-8 py-4 uppercase hover:bg-[#223614] hover:text-white animate-button animate-text">
                   Let's Chat <ArrowRightIcon className="h-5 w-5" />
               </button>
           </div>
   
   
   
-            <div className="w-full flex  items-center justify-center md:justify-end ">
-              <div className="relative w-full max-w-sm mr-12">
+            <div className="w-full flex items-center justify-center md:justify-start">
+              <div className="relative w-full max-w-sm md:max-w-md lg:max-w-lg">
                 
-                <div className="relative mx-auto flex items-center justify-center aspect-[4/6] w-[54%] md:w-[94%] overflow-hidden rounded-t-full rounded-b-none animate-image">
+                <div className="relative mx-auto flex items-center justify-center aspect-[4/6] w-[70%] md:w-[75%] lg:w-[80%] overflow-hidden rounded-t-full rounded-b-none animate-image">
                   <Image
                     src="/daiga-ellaby-Ct6LBZHaOSc-unsplash.jpg"
                     alt="Lilac therapy space"
@@ -186,7 +186,7 @@ const page = () => {
                   />
                 </div>
   
-                <div className="absolute md:-bottom-8 md:-right-10 -bottom-8 right-16 h-28 w-28 overflow-hidden rounded-full border border-black/10 bg-white md:h-50 md:w-50 animate-image">
+                <div className="absolute md:-bottom-8 md:-right-10 -bottom-8 right-10 h-35 w-35 md:h-40 md:w-40 lg:h-50 lg:w-50 overflow-hidden rounded-full border border-black/10 bg-white animate-image">
                   <Image
                     src="/lilac+template+white+lilac.jpeg"
                     alt="Lilac portrait"
@@ -203,9 +203,9 @@ const page = () => {
       </section>
       <section id="faq" className="w-full  px-4 py-20">
       <div className="mx-auto w-full max-w-6xl">
-        <div className="grid gap-10 md:grid-cols-2 md:items-start">
+        <div className="grid gap-10 md:grid-cols-2 md:items-center">
           <div className="w-full flex justify-center md:justify-end mr-20">
-            <div className="w-[25%] md:w-[50%] max-w-md overflow-hidden rounded-t-full rounded-b-none">
+            <div className="w-[40%] md:w-[60%] lg:w-[80%] max-w-md overflow-hidden rounded-t-full rounded-b-none">
               <div className="relative aspect-[4/6] w-full animate-image">
                 <Image
                   src="/myxa69-APKZU4NJcgs-unsplash.jpg"
@@ -218,51 +218,53 @@ const page = () => {
             </div>
           </div>
 
-          <div className="w-full px-10 ">
-            <h2 className="text-5xl font-medium animate-text">FAQs</h2>
+          <div className="w-full flex items-center justify-center px-4">
+            <div className="w-full">
+              <h2 className="text-3xl md:text-4xl lg:text-6xl font-medium animate-text text-left">FAQs</h2>
 
-            <div className="mt-8 border-t border-black/15">
-              {faqs.map((item) => {
-                const isOpen = openId2 === item.id;
+              <div className="mt-8 border-t border-black/15 w-full">
+                {faqs.map((item) => {
+                  const isOpen = openId2 === item.id;
 
-                return (
-                  <div key={item.id} className="border-b border-black/15">
-                    <button
-                      type="button"
-                      onClick={() => toggle2(item.id)}
-                      className="w-full py-2 text-left  animate-text"
-                      aria-expanded={isOpen}
-                    >
-                      <div className="flex items-center gap-8">
-                        <div className={`plus-icon h-12 w-12 ${isOpen ? 'open' : ''} text-gray-900 flex-shrink-0`}></div>
-                        <span className="text-4xl font-medium animate-text">
-                          {item.q}
-                        </span>
+                  return (
+                    <div key={item.id} className="border-b border-black/15 w-full">
+                      <button
+                        type="button"
+                        onClick={() => toggle2(item.id)}
+                        className="w-full py-2 text-left  animate-text"
+                        aria-expanded={isOpen}
+                      >
+                        <div className="flex items-center gap-8">
+                          <div className={`plus-icon mt-1 h-8 w-8 ${isOpen ? 'open' : ''} text-gray-900`}></div>
+                          <span className="text-xl md:text-3xl lg:text-3xl font-medium animate-text">
+                            {item.q}
+                          </span>
+                        </div>
+                      </button>
+
+                      <div
+                        className={`overflow-hidden transition-all duration-200 ${
+                          isOpen ? "max-h-40 pb-6" : "max-h-0"
+                        }`}
+                      >
+                        <p className="pl-9 leading-relaxed text-lg md:text-xl lg:text-2xl">
+                          {item.a}
+                        </p>
                       </div>
-                    </button>
-
-                    <div
-                      className={`overflow-hidden transition-all duration-200 ${
-                        isOpen ? "max-h-40 pb-6" : "max-h-0"
-                      }`}
-                    >
-                      <p className="pl-9 leading-relaxed">
-                        {item.a}
-                      </p>
                     </div>
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>
       </div>
       </section>
       <section id="my-pro-bg" className="w-full bg-[#e5e0da] px-4 py-20">
-            <div className="mx-auto w-full sm:max-w-xl px-10">
-              <h1 className="text-4xl font-semibold text-center">My Professional Background</h1>
+            <div className="mx-auto w-full md:max-w-8xl lg:max-w-6xl px-4 md:px-10">
+              <h1 className="lg:text-5xl text-3xl font-semibold text-center">My Professional Background</h1>
       
-              <div className="mt-10 border-t border-black/20">
+              <div className="mt-10 max-w-3xl mx-auto border-t border-black/20">
                 {items.map((item) => {
                   const isOpen = openId === item.id;
       
@@ -274,9 +276,9 @@ const page = () => {
                         className="w-full py-6 flex items-center justify-between text-left animate-text"
                         aria-expanded={isOpen}
                       >
-                        <span className="text-xl font-medium">{item.title}</span>
+                        <span className="text-xl lg:text-xl font-medium">{item.title}</span>
 
-                        <div className={`plus-icon h-6 w-6 ${isOpen ? 'open' : ''}`}></div>
+                        <div className={`plus-icon h-6 w-6 font-medium ${isOpen ? 'open' : ''}`}></div>
                       </button>
       
                       <div
@@ -284,7 +286,7 @@ const page = () => {
                           isOpen ? "max-h-40 pb-6" : "max-h-0"
                         }`}
                       >
-                        <p className="max-w-3xl mx-20 text-base leading-relaxed text-black/80">
+                        <p className="max-w-3xl mx-20 text-base lg:text-lg leading-relaxed text-black/80 font-medium">
                           {item.content}
                         </p>
                       </div>
@@ -295,39 +297,40 @@ const page = () => {
             </div>
       </section>
       <section id="get-started" className="w-full bg-[#7e7b46] px-4 py-30">
-            <div className="mx-auto max-w-6xl text-white">
-              <div className="flex flex-col items-center gap-14">
-                <h1 className="text-3xl font-semibold animate-text">Get started today.</h1>
-      
-                <div className="lg:max-w-md text-center animate-text">
-                  <p className="text-lg md:text-xl leading-relaxed">
-                    Ready to take the first step towards a happier, healthier you?
-                  </p>
-                  <p className="text-lg md:text-xl leading-relaxed">
-                    Contact me to book your first session. I look forward to starting this therapeutic
-                    journey with you.
-                  </p>
-                </div>
-      
-                <button className="mt-2 flex items-center gap-2 border border-white px-8 py-4 uppercase hover:bg-white hover:text-[#7e7b46] animate-button animate-text">
-                  Get in Touch <ArrowRightIcon className="h-5 w-5" />
-                </button>
-              </div>
+        <div className="mx-auto text-white">
+          <div className="flex flex-col items-center gap-14">
+            <h1 className="text-3xl font-semibold animate-text">Get started today.</h1>
+  
+            <div className="text-center animate-text px-10">
+              <p className="text-xl md:text-2xl leading-relaxed">
+                Ready to take the first step towards a happier, healthier you?
+              </p>
+              <p className="text-xl md:text-2xl leading-relaxed whitespace-pre-line">
+                {`Contact me to book your first session. I look forward to starting this
+              therapeutic journey with you.`}
+              </p>
             </div>
+  
+            <button className="mt-2 flex items-center gap-2 border border-white px-8 py-4 uppercase hover:bg-white hover:text-[#7e7b46] animate-button animate-text">
+              Get in Touch <ArrowRightIcon className="h-5 w-5" />
+            </button>
+          </div>
+        </div>
       </section>
-      <section id="contact" className="w-full px-10 py-14">
-      <div className="mx-auto">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_0.5fr_0.4fr]">
-          <div className="space-y-4 animate-text">
-            <h3 className="text-3xl font-semibold uppercase tracking-widest">
+      <section id="contact" className="w-full px-10 py-25 border-t border-black">
+       <div className="mx-auto">
+        <div className="grid gap-12 md:grid-cols-[3fr_1fr_1fr] items-start">
+          {/* Left section - text starts from left */}
+          <div className="space-y-8 animate-text md:text-left text-center">
+            <h3 className="lg:text-5xl text-3xl font-semibold uppercase tracking-widest">
               Lilac Template
             </h3>
-            <div className="grid gap-6 text-xl  ">
+            <div className="grid gap-6 text-xl">
               <div className="space-y-1">
                 <p className="leading-relaxed">123 Example Road</p>
                 <p className="leading-relaxed">Minneapolis, MN</p>
               </div>
-              <div className="space-y-1 ">
+              <div className="space-y-2">
                 <a
                   href="mailto:email@example.com"
                   className="block underline"
@@ -343,28 +346,32 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="space-y-4 md:justify-self-end animate-text">
-            <h3 className="text-2xl font-semibold uppercase tracking-widest">
+
+          {/* Middle section - text starts from left */}
+          <div className="space-y-8 animate-text md:text-left text-center">
+            <h3 className="lg:text-4xl text-2xl font-semibold uppercase tracking-widest">
               Hours
             </h3>
-            <div className="grid  gap-x-8 text-xl">
+            <div className="grid gap-x-8 text-xl">
               <p className="leading-relaxed">Monday – Friday</p>
-              <p className="leading-relaxed ">10am – 6pm</p>
+              <p className="leading-relaxed">10am – 6pm</p>
             </div>
           </div>
-          <div className="space-y-4 md:justify-self-end md:text-right animate-text">
-            <h3 className="text-2xl font-semibold uppercase tracking-widest">
+
+          {/* Right section - text starts from right */}
+          <div className="space-y-8 animate-text md:text-right text-center">
+            <h3 className="lg:text-4xl text-2xl font-semibold uppercase tracking-widest">
               Find
             </h3>
 
-            <nav className="flex flex-col gap-2 text-xl underline">
-              <a href="#home" >
+            <nav className="flex flex-col gap-2 text-xl underline md:items-end items-center">
+              <a href="#home">
                 Home
               </a>
-              <a href="#contact" >
+              <a href="#contact">
                 Contact
               </a>
-              <a href="#blog" >
+              <a href="#blog">
                 Blog
               </a>
             </nav>
