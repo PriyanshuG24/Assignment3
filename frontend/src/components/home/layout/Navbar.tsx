@@ -37,7 +37,7 @@ const Navbar = () => {
       <header className={`sticky top-0 z-50 transition-transform duration-300 ease-in-out hidden md:block ${
         isVisible ? "translate-y-0" : "-translate-y-full"
       }`}>
-        <nav className="mx-auto flex max-w-6xl items-center justify-between px-10 py-4">
+        <nav className="mx-auto flex items-center justify-between px-10 py-4">
           <div className="flex items-center gap-3">
             <button
               onClick={toggleMenu}

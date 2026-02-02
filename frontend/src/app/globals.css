@@ -30,3 +30,65 @@ body {
   color: var(--foreground);
   font-family: "Gopher", sans-serif;
 }
+
+/* Base animation classes - apply to ALL text and images */
+.animate-text {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: all 0.8s ease-out;
+}
+
+.animate-image {
+  opacity: 0;
+  transform: translateY(3rem);
+  transition: all 1s ease-out;
+}
+
+/* When element comes into view */
+.animate-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-button {
+  transition: all 2s ease-out;
+}
+
+/* Custom plus icon animation - vertical line rotates to merge with horizontal */
+.plus-icon {
+  position: relative;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.plus-icon::before,
+.plus-icon::after {
+  content: '';
+  position: absolute;
+  background-color: currentColor;
+  transition: all 0.3s ease;
+}
+
+.plus-icon::before {
+  /* Horizontal line - stays in place */
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  transform: translateY(-50%);
+}
+
+.plus-icon::after {
+  /* Vertical line - rotates to merge with horizontal */
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%) rotate(0deg);
+  transform-origin: center;
+}
+
+.plus-icon.open::after {
+  /* Vertical line rotates -90 degrees to merge with horizontal (opposite direction) */
+  transform: translateX(-50%) rotate(-90deg);
+}
