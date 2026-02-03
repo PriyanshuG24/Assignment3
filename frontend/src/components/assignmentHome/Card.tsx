@@ -10,7 +10,7 @@ const Card = ({ items }: CardProps) => {
       {items.map((item) => (
         <div
           key={item.id}
-          className="relative p-8 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl animate-text group border border-purple-300 rounded-xl "
+          className="relative p-8 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl animate-text group border border-pink-300 rounded-xl "
         >
           <span className="absolute left-0 top-6 h-16 w-1 rounded-full bg-purple-gradient" />
           <h3 className="ml-4 mb-4 text-xl md:text-2xl font-semibold text-dark">

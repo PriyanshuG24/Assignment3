@@ -2,6 +2,7 @@
 
 import React, { useState,useEffect } from 'react'
 import { Menu, X, ChevronRight } from 'lucide-react'
+import Image from 'next/image'
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -37,8 +38,17 @@ const Navbar = () => {
         isVisible ? 'translate-y-0' : '-translate-y-full'
       }`}>
         <nav className="max-w-7xl mx-auto flex items-center justify-between">
-          <div className="text-2xl font-bold text-purple-dark uppercase">
-            Solace
+          <div className="flex items-center">
+            <Image
+              src="/Assignment/Logo.png"
+              alt="Solace Logo"
+              width={40}
+              height={40}
+              className="mr-2"
+            />
+            <span className="text-2xl font-bold text-purple-dark uppercase">
+              Solace
+            </span>
           </div>
           <div className="hidden md:flex items-center space-x-8">
             {menuItems.map((item) => (
@@ -78,9 +88,18 @@ const Navbar = () => {
             <div className="flex-1 flex items-center justify-center px-6">
               <div className="w-full max-w-md space-y-6">
                 <div className="text-center mb-12">
-                  <h1 className="text-4xl font-bold text-purple-dark mb-2 uppercase">
-                    Solace
-                  </h1>
+                  <div className="flex items-center justify-center mb-4">
+                    <Image
+                      src="/Assignment/Logo.png"
+                      alt="Solace Logo"
+                      width={50}
+                      height={50}
+                      className="mr-3"
+                    />
+                    <h1 className="text-4xl font-bold text-purple-dark uppercase">
+                      Solace
+                    </h1>
+                  </div>
                   <p className="text-purple-dark">
                     Navigate through sections
                   </p>
