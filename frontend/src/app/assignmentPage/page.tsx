@@ -312,9 +312,9 @@ const page = () => {
               Starting therapy can feel like a <span className="font-semibold text-primary">big step</span>.
             </p>
             <p>
-              If you're feeling <span className="underline decoration-purple-300 decoration-2">overwhelmed</span>, 
-              <span className="underline decoration-purple-300 decoration-2">anxious</span>, or 
-              <span className="underline decoration-purple-300 decoration-2"> burned out</span>, 
+              If you're feeling <span className="text-primary font-semibold">overwhelmed</span>, 
+              <span className="text-primary font-semibold">anxious</span>, or 
+              <span className="text-primary font-semibold"> burned out</span>, 
               support is available.
             </p>
             <p className="font-medium">
@@ -434,7 +434,7 @@ const page = () => {
                     <label className="block text-dark font-medium mb-2">Full Name *</label>
                     <input 
                       type="text" 
-                      className="w-full px-4 py-3 rounded-xl border border-purple-200/50 bg-white/50 focus:border-purple-400 focus:outline-none focus:ring-2 focus:ring-purple-200 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-pink-200 bg-white/50 focus:border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-200 transition-all"
                       placeholder="Your name"
                     />
                   </div>
@@ -443,7 +443,7 @@ const page = () => {
                     <label className="block text-dark font-medium mb-2">Email Address *</label>
                     <input 
                       type="email" 
-                      className="w-full px-4 py-3 rounded-xl border border-purple-200/50 bg-white/50 focus:border-purple-400 focus:outline-none focus:ring-2 focus:ring-purple-200 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-pink-200 bg-white/50 focus:border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-200 transition-all"
                       placeholder="your.email@example.com"
                     />
                   </div>
@@ -452,7 +452,7 @@ const page = () => {
                     <label className="block text-dark font-medium mb-2">Phone Number</label>
                     <input 
                       type="tel" 
-                      className="w-full px-4 py-3 rounded-xl border border-purple-200/50 bg-white/50 focus:border-purple-400 focus:outline-none focus:ring-2 focus:ring-purple-200 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-pink-200 bg-white/50 focus:border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-200 transition-all"
                       placeholder="(555) 123-4567"
                     />
                   </div>
@@ -461,7 +461,7 @@ const page = () => {
                     <label className="block text-dark font-medium mb-2">What brings you to therapy? *</label>
                     <textarea 
                       rows={4}
-                      className="w-full px-4 py-3 rounded-xl border border-purple-200/50 bg-white/50 focus:border-purple-400 focus:outline-none focus:ring-2 focus:ring-purple-200 transition-all resize-none"
+                      className="w-full px-4 py-3 rounded-xl border border-pink-200 bg-white/50 focus:border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-200 transition-all resize-none"
                       placeholder="Share a bit about what you're hoping to work on..."
                     ></textarea>
                   </div>
@@ -654,7 +654,7 @@ const page = () => {
               </ul>
             </div>
           </div>
-          <div className="border-t border-purple-400/30 mb-8"></div>
+          <div className="border-t border-pink-300 mb-8"></div>
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-center md:text-left">
               <p className="text-dark">
@@ -675,7 +675,7 @@ const page = () => {
               </p>
             </div>
           </div>
-          <div className="mt-8 pt-8 border-t border-purple-400/30">
+          <div className="mt-8 pt-8 border-t border-pink-300">
             <p className="text-dark text-sm text-center leading-relaxed">
               <strong>Disclaimer:</strong> This website is for informational purposes only and does not constitute a therapeutic relationship. 
               If you are experiencing a mental health emergency, please call 911 or go to your nearest emergency room.
