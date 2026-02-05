@@ -296,6 +296,95 @@ const page = () => {
           <ProfessionalBackground />
         </div>
       </section>
+      <section id="office" className="px-4 py-16 glass my-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12 animate-text">
+            <div className="inline-flex items-center justify-center mb-6">
+              <div className="w-12 h-0.5 bg-pink-600"></div>
+              <div className="w-3 h-3 bg-pink-600 rounded-full mx-3"></div>
+              <div className="w-12 h-0.5 bg-pink-600"></div>
+            </div>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-dark leading-tight mb-4">
+              My Office
+            </h2>
+            <p className="text-xl md:text-2xl text-secondary">
+              A calm, grounding space for your healing journey
+            </p>
+          </div>
+          <div className="grid grid-cols-2 gap-8 mb-12">
+            <div className="relative aspect-[2/1]  overflow-hidden rounded-3xl glass-card animate-image">
+              <Image
+                src="/Assignment/office1.jpeg"
+                alt="Therapy office interior with natural light"
+                fill
+                className="object-cover object-center"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-dark/20 via-transparent to-transparent pointer-events-none"></div>
+            </div>
+            <div className="relative aspect-[2/1]  overflow-hidden rounded-3xl glass-card animate-image" style={{animationDelay: '200ms'}}>
+              <Image
+                src="/Assignment/office2.jpeg"
+                alt="Comfortable therapy seating area"
+                fill
+                className="object-cover object-center"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-dark/20 via-transparent to-transparent pointer-events-none"></div>
+            </div>
+          </div>
+          <div className="max-w-4xl mx-auto text-center animate-text" style={{animationDelay: '400ms'}}>
+            <div className="glass-card p-8 rounded-2xl border border-secondary/30">
+              <h3 className="text-2xl md:text-3xl font-semibold text-primary mb-6">
+                Santa Monica Healing Space
+              </h3>
+              
+              <div className="space-y-4 text-lg md:text-xl text-dark leading-relaxed">
+                <p>
+                  My Santa Monica office is a <span className="font-semibold text-primary">quiet, private space</span> designed to feel calm and grounding. Natural light, comfortable seating, and a simple environment help clients feel at ease.
+                </p>
+                
+                <p className="font-medium">
+                  In-person sessions are available in Santa Monica, with <span className="text-primary font-semibold">secure telehealth</span> offered across California.
+                </p>
+              </div>
+              <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div className="text-center">
+                  <div className="w-16 h-16 glass-button rounded-full flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">☀️</span>
+                  </div>
+                  <h4 className="font-semibold text-dark mb-2">Natural Light</h4>
+                  <p className="text-secondary text-sm">Bright, airy space for comfort</p>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-16 h-16 glass-button rounded-full flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">🪑</span>
+                  </div>
+                  <h4 className="font-semibold text-dark mb-2">Comfortable Seating</h4>
+                  <p className="text-secondary text-sm">Relaxed environment for sessions</p>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-16 h-16 glass-button  rounded-full flex items-center justify-center mx-auto mb-3">
+                    <span className="text-white text-2xl">🔒</span>
+                  </div>
+                  <h4 className="font-semibold text-dark mb-2">Private & Secure</h4>
+                  <p className="text-secondary text-sm">Confidential space for healing</p>
+                </div>
+              </div>
+              <div className="mt-8">
+                <button className="glass-button px-8 py-4 text-lg font-semibold animate-button group">
+                  Visit the Office
+                  <span className="inline-block ml-2 transition-transform duration-300 group-hover:translate-x-1">
+                    →
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <section id="get-started" className="px-4 py-16 glass my-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 animate-text">
@@ -494,95 +583,6 @@ const page = () => {
                 <p className="text-sm text-secondary mt-6 text-center">
                   Your information is kept confidential and secure.
                 </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="office" className="px-4 py-16 glass my-4">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12 animate-text">
-            <div className="inline-flex items-center justify-center mb-6">
-              <div className="w-12 h-0.5 bg-pink-600"></div>
-              <div className="w-3 h-3 bg-pink-600 rounded-full mx-3"></div>
-              <div className="w-12 h-0.5 bg-pink-600"></div>
-            </div>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-dark leading-tight mb-4">
-              My Office
-            </h2>
-            <p className="text-xl md:text-2xl text-secondary">
-              A calm, grounding space for your healing journey
-            </p>
-          </div>
-          <div className="grid grid-cols-2 gap-8 mb-12">
-            <div className="relative aspect-[2/1]  overflow-hidden rounded-3xl glass-card animate-image">
-              <Image
-                src="/Assignment/office1.jpeg"
-                alt="Therapy office interior with natural light"
-                fill
-                className="object-cover object-center"
-                priority
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-dark/20 via-transparent to-transparent pointer-events-none"></div>
-            </div>
-            <div className="relative aspect-[2/1]  overflow-hidden rounded-3xl glass-card animate-image" style={{animationDelay: '200ms'}}>
-              <Image
-                src="/Assignment/office2.jpeg"
-                alt="Comfortable therapy seating area"
-                fill
-                className="object-cover object-center"
-                priority
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-dark/20 via-transparent to-transparent pointer-events-none"></div>
-            </div>
-          </div>
-          <div className="max-w-4xl mx-auto text-center animate-text" style={{animationDelay: '400ms'}}>
-            <div className="glass-card p-8 rounded-2xl border border-secondary/30">
-              <h3 className="text-2xl md:text-3xl font-semibold text-primary mb-6">
-                Santa Monica Healing Space
-              </h3>
-              
-              <div className="space-y-4 text-lg md:text-xl text-dark leading-relaxed">
-                <p>
-                  My Santa Monica office is a <span className="font-semibold text-primary">quiet, private space</span> designed to feel calm and grounding. Natural light, comfortable seating, and a simple environment help clients feel at ease.
-                </p>
-                
-                <p className="font-medium">
-                  In-person sessions are available in Santa Monica, with <span className="text-primary font-semibold">secure telehealth</span> offered across California.
-                </p>
-              </div>
-              <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="text-center">
-                  <div className="w-16 h-16 glass-button rounded-full flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">☀️</span>
-                  </div>
-                  <h4 className="font-semibold text-dark mb-2">Natural Light</h4>
-                  <p className="text-secondary text-sm">Bright, airy space for comfort</p>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-16 h-16 glass-button rounded-full flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">🪑</span>
-                  </div>
-                  <h4 className="font-semibold text-dark mb-2">Comfortable Seating</h4>
-                  <p className="text-secondary text-sm">Relaxed environment for sessions</p>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-16 h-16 glass-button  rounded-full flex items-center justify-center mx-auto mb-3">
-                    <span className="text-white text-2xl">🔒</span>
-                  </div>
-                  <h4 className="font-semibold text-dark mb-2">Private & Secure</h4>
-                  <p className="text-secondary text-sm">Confidential space for healing</p>
-                </div>
-              </div>
-              <div className="mt-8">
-                <button className="glass-button px-8 py-4 text-lg font-semibold animate-button group">
-                  Visit the Office
-                  <span className="inline-block ml-2 transition-transform duration-300 group-hover:translate-x-1">
-                    →
-                  </span>
-                </button>
               </div>
             </div>
           </div>
